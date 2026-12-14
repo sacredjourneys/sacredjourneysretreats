@@ -307,7 +307,7 @@ h2.sec em{font-style:italic}
       <div class="ss-day"><div class="ss-day-when"><b>Sun 28</b><span>Easter Sunday</span></div><div class="ss-day-what"><h3>Familia Sagrada, day two</h3><p>The festival continues through Easter Sunday. We stay the night instead of rushing out.</p></div></div>
       <div class="ss-day"><div class="ss-day-when"><b>Mon 29</b><span>Departure</span></div><div class="ss-day-what"><h3>Breakfast and goodbyes</h3><p>One last breakfast together, then home.</p></div></div>
     </div>
-    <p class="ss-week-note reveal">The ceremonies are optional, and they are part of the experience. If you choose not to sit, you share dinner at the Finca instead.</p>
+    <p class="ss-week-note reveal">The ceremonies are optional, and they are part of the experience. You can join both, one or neither. On a night you don't sit, you share dinner at the Finca instead.</p>
     <div class="ss-fest reveal">
       <span>Live medicine music</span><span>Cacao ceremonies</span><span>Temazcal</span><span>Sound healing</span><span>Voice activation</span><span>Kinetic dance</span><span>Talks</span><span>Workshops</span>
     </div>
@@ -478,8 +478,8 @@ var ROOMS={
 };
 var GIVE=[0,100,250,500];
 var WA='529542061152';
-var NO_CEREMONY=250; // per person, taken off if someone skips both ceremonies
-var st={room:'hostal',alone:false,people:1,cer:true,tue:false,give:0};
+var PER_CEREMONY=125; // per person, taken off for each ceremony someone skips
+var st={room:'hostal',alone:false,people:1,cer:2,tue:false,give:0};
 var fmt=function(n){return '$'+n.toLocaleString('en-US')};
 
 // Room cards
@@ -501,7 +501,7 @@ function render(){
   opts(document.getElementById('qRoom'),Object.keys(ROOMS).map(function(k){return {v:k,t:ROOMS[k].name,s:'from '+fmt(ROOMS[k].shared)}}),st.room,function(v){st.room=v;st.alone=false;st.people=ROOMS[v].alone?2:Math.max(ROOMS[v].min,st.people)});
   var sw=document.getElementById('qShareWrap');sw.style.display=r.alone?'':'none';
   if(r.alone)opts(document.getElementById('qShare'),[{v:false,t:'Sharing',s:fmt(r.shared)+' per person'},{v:true,t:'On my own',s:fmt(r.alone)}],st.alone,function(v){st.alone=v});
-  opts(document.getElementById('qCer'),[{v:true,t:'Yes, both nights',s:'Wednesday and Thursday'},{v:false,t:'No, dinner instead',s:'-'+fmt(NO_CEREMONY)+' per person'}],st.cer,function(v){st.cer=v});
+  opts(document.getElementById('qCer'),[{v:2,t:'Both ceremonies',s:'Wednesday and Thursday'},{v:1,t:'One ceremony',s:'-'+fmt(PER_CEREMONY)+' per person'},{v:0,t:'No ceremonies',s:'-'+fmt(PER_CEREMONY*2)+' per person'}],st.cer,function(v){st.cer=v});
   var tuePP=st.alone?r.tueAlone:r.tueShared;
   opts(document.getElementById('qTue'),[{v:false,t:'No, Wednesday',s:'Arrive March 24'},{v:true,t:'Yes, Tuesday',s:'Arrive March 23, +'+fmt(tuePP)+' per person'}],st.tue,function(v){st.tue=v});
   opts(document.getElementById('qGive'),GIVE.map(function(g){return {v:g,t:g?'+'+fmt(g):'No, thank you'}}),st.give,function(v){st.give=v});
@@ -513,18 +513,18 @@ function render(){
 
   var base=st.alone?r.alone:r.shared,n=st.people,nights=st.tue?6:5;
   var lines=[[r.name+(r.alone?(st.alone?', on your own':', sharing'):'')+' &times; '+n,base*n]];
-  if(!st.cer)lines.push(['No ceremonies &times; '+n,-NO_CEREMONY*n]);
+  if(st.cer<2)lines.push([(st.cer?'One ceremony':'No ceremonies')+' &times; '+n,-PER_CEREMONY*(2-st.cer)*n]);
   if(st.tue)lines.push(['Tuesday night &times; '+n,tuePP*n]);
   if(st.give)lines.push(['Giving more &times; '+n,st.give*n]);
   var total=lines.reduce(function(a,l){return a+l[1]},0);
   document.getElementById('sTotal').textContent=fmt(total);
   document.getElementById('sPP').textContent=n>1?fmt(total/n)+' per person, '+n+' people':'For one person';
   document.getElementById('sLines').innerHTML=lines.map(function(l){return '<li><span>'+l[0]+'</span><span>'+(l[1]<0?'-'+fmt(-l[1]):fmt(l[1]))+'</span></li>'}).join('');
-  document.getElementById('sIncl').textContent=nights+' nights at the Finca, '+(st.tue?'Tuesday':'Wednesday')+' to Monday. All meals. '+(st.cer?'Two open ceremonies with Humberto. ':'Dinner instead of ceremony on Wednesday and Thursday. ')+'Familia Sagrada festival pass. Prices in USD.';
+  document.getElementById('sIncl').textContent=nights+' nights at the Finca, '+(st.tue?'Tuesday':'Wednesday')+' to Monday. All meals. '+(st.cer===2?'Two open ceremonies with Humberto. ':st.cer===1?'One open ceremony with Humberto, dinner on the other night. ':'Dinner instead of ceremony on Wednesday and Thursday. ')+'Familia Sagrada festival pass. Prices in USD.';
   var msg='Hi Trevor, I would like to come to Semana Santa 2027 at Finca El Péndulo.\n\n'+
     'Room: '+r.name+(r.alone?(st.alone?' (on my own)':' (sharing)'):'')+'\n'+
     'People: '+n+'\n'+
-    'Ceremonies: '+(st.cer?'yes, both nights':'no, dinner instead')+'\n'+
+    'Ceremonies: '+(st.cer===2?'both nights':st.cer===1?'one night':'none, dinner instead')+'\n'+
     'Arriving: '+(st.tue?'Tuesday March 23':'Wednesday March 24')+', leaving Monday March 29\n'+
     (st.give?'Giving more: '+fmt(st.give)+' per person\n':'')+
     'Total: '+fmt(total)+' USD';
