@@ -74,6 +74,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .wl-form input[type=text],.wl-form input[type=email]{width:100%;font-family:var(--sans);font-weight:300;font-size:16px;color:var(--off);background:transparent;border:none;border-bottom:0.5px solid #5a5652;border-radius:0;padding:14px 2px;transition:border-color 0.25s}
 .wl-form input::placeholder{color:#8f8a84}
 .wl-form input:focus{outline:none;border-color:var(--off)}
+.wl-now{display:inline-block;margin-bottom:6px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#e2c79f;text-decoration:none;border-bottom:0.5px solid #6a5a44;padding-bottom:4px}
+.wl-now:hover{color:var(--off)}
 .wl-check{display:flex;gap:12px;align-items:flex-start;margin-top:20px;font-size:13px;line-height:1.6;color:#a8a5a0;cursor:pointer}
 .wl-check input{margin-top:4px;width:15px;height:15px;accent-color:#c9a77c;flex-shrink:0}
 .wl-submit{display:block;width:100%;margin-top:26px;background:var(--off);color:var(--ink);border:none;cursor:pointer;padding:18px 24px;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;transition:background 0.2s;border-radius:1px}
@@ -177,6 +179,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
     <p class="wl-eyebrow">Sacred plant medicine retreats &middot; Puerto Escondido, Mexico</p>
     <h1>The next retreat opens<br><em>to this list first.</em></h1>
     <p class="wl-hero-sub">Seven days. Ten to fifteen people. Ceremony held by Humberto and his team, inside a community that stays with you after you go home. The November 2026 retreat filled with twelve people, most of them returning or sent by someone who came before.</p>
+    <a href="/semanasanta" class="wl-now">Open now: Semana Santa 2027 in Jalisco &rarr;</a>
     <form id="wlForm" class="wl-form" novalidate>
       <input type="hidden" name="access_key" value="7398f012-50bd-499b-b8de-fd4b2c176209">
       <input type="hidden" name="subject" value="New Sacred Journeys retreat waitlist signup">
@@ -186,7 +189,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
         <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
         <input type="email" name="email" placeholder="Your email" autocomplete="email" required>
       </div>
-      <label class="wl-check"><input type="checkbox" name="spring_gathering" id="springBox" value="Yes">Also tell me about Semana Santa and the Medicine Music Festival in Jalisco.</label>
+      <label class="wl-check"><input type="checkbox" name="summer_pnw" value="Yes">Also tell me about the summer retreat in the Pacific Northwest.</label>
       <button type="submit" class="wl-submit">Join the waitlist</button>
       <p class="wl-status" id="wlStatus" role="status" aria-live="polite"></p>
     </form>
@@ -239,16 +242,16 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 <section class="wl-imgbreak reveal"><img src="img-humberto-fire.jpg" alt="Humberto tending the ceremonial fire" loading="lazy"></section>
 <section class="wl-spring dark" id="spring">
   <div class="wrap reveal">
-    <span class="s-label">Sooner than November</span>
+    <span class="s-label">Open now &middot; Sooner than November</span>
     <h2>Semana Santa with Humberto.</h2>
     <p>If next year feels far away, there is something sooner. Over Easter week, Humberto holds ceremony at <span class="emph">Finca El P&eacute;ndulo</span> in the Altos de Jalisco, about an hour from Guadalajara.</p>
-    <p>Then comes the weekend of the <span class="emph">Medicine Music Festival</span>, the reunion of Familia Sagrada. It is a very special weekend. We have gone two years in a row, and 2027 will be our third.</p>
+    <p>Then comes the <span class="emph">Familia Sagrada</span> festival of medicine music, the reunion of the bigger family. It is a very special weekend. We have gone two years in a row, and 2027 will be our third. This year we are bringing a small group.</p>
     <div class="wl-dates">
       <div class="wl-date"><span>Ceremony</span><span>Wednesday and Thursday, March 24 and 25, 2027</span></div>
-      <div class="wl-date"><span>Medicine Music Festival</span><span>Saturday and Sunday, March 27 and 28, 2027</span></div>
+      <div class="wl-date"><span>Familia Sagrada festival</span><span>Saturday and Sunday, March 27 and 28, 2027</span></div>
     </div>
     <div class="wl-spring-actions">
-      <button type="button" class="wl-btn-outline" id="springJoin">Tell me about it</button>
+      <a href="/semanasanta" class="wl-btn-outline">See the week and prices</a>
       <a href="https://www.instagram.com/fincaelpendulooficial/" class="text-link" target="_blank" rel="noopener">Finca El P&eacute;ndulo on Instagram</a>
     </div>
   </div>
@@ -283,12 +286,6 @@ document.querySelectorAll('.wl-vid').forEach(function(b){
     f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='Participant story';
     b.innerHTML='';b.appendChild(f);b.style.cursor='default';
   },{once:true});
-});
-// Spring button: tick the box and go to the form
-document.getElementById('springJoin').addEventListener('click',function(){
-  document.getElementById('springBox').checked=true;
-  document.getElementById('join').scrollIntoView({behavior:'smooth'});
-  setTimeout(function(){document.querySelector('#wlForm [name=name]').focus({preventScroll:true})},700);
 });
 // Waitlist form
 (function(){
