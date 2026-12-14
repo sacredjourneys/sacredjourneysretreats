@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="img-fire.jpg">
+<link rel="preload" as="image" href="img-finca-festival.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P0KGBN3LWJ"></script>
@@ -69,8 +69,8 @@ h2.sec em{font-style:italic}
 /* HERO */
 .ss-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding-top:56px;overflow:hidden}
 .ss-hero-bg{position:absolute;inset:0;z-index:0}
-.ss-hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
-.ss-hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(10,8,6,0.95) 0%,rgba(10,8,6,0.8) 35%,rgba(10,8,6,0.45) 70%,rgba(10,8,6,0.25) 100%)}
+.ss-hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.ss-hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(10,8,6,0.92) 0%,rgba(10,8,6,0.7) 32%,rgba(10,8,6,0.3) 65%,rgba(10,8,6,0.1) 100%)}
 .ss-hero-content{position:relative;z-index:2;padding:0 56px 84px;max-width:700px}
 .ss-eyebrow{font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(245,243,238,0.65);margin-bottom:24px}
 .ss-hero h1{font-family:var(--serif);font-size:clamp(44px,5.6vw,80px);font-weight:300;color:var(--off);line-height:1.04;margin-bottom:26px}
@@ -109,6 +109,14 @@ h2.sec em{font-style:italic}
 .ss-fest{margin-top:48px;display:flex;flex-wrap:wrap;gap:10px}
 .ss-fest span{font-size:12px;letter-spacing:0.04em;color:#cbc8c2;border:0.5px solid #2c2a28;padding:8px 14px}
 
+/* GALLERY */
+.ss-gallery{background:var(--ink);padding:0 56px 96px}
+.ss-gallery .s-label{color:#6a6662}
+.ss-gal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:240px;gap:10px;grid-auto-flow:dense}
+.ss-gal img{width:100%;height:100%;object-fit:cover}
+.ss-gal img:nth-child(1){grid-row:span 2}
+.ss-gal img:nth-child(4){grid-row:span 2}
+@media(max-width:860px){.ss-gallery{padding:0 22px 72px}.ss-gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.ss-gal img:nth-child(4){grid-row:auto}}
 /* PLACE */
 .ss-place{display:grid;grid-template-columns:1fr 1fr;min-height:70vh}
 .ss-place-img{overflow:hidden}
@@ -250,7 +258,7 @@ h2.sec em{font-style:italic}
 
 <!-- HERO -->
 <section class="ss-hero">
-  <div class="ss-hero-bg"><img src="img-fire.jpg" alt="Ceremonial fire"></div>
+  <div class="ss-hero-bg"><img src="img-finca-festival.jpg" alt="Musicians playing under the palapa at Finca El P&eacute;ndulo, with agave fields behind"></div>
   <div class="ss-hero-overlay"></div>
   <div class="ss-hero-content">
     <p class="ss-eyebrow reveal">Semana Santa 2027 &middot; Finca El P&eacute;ndulo, Jalisco</p>
@@ -278,7 +286,7 @@ h2.sec em{font-style:italic}
         <div class="ss-year now"><b>2027</b><span>Come with us</span></div>
       </div>
     </div>
-    <div class="ss-why-img reveal"><img src="img-humberto.jpg" alt="Humberto" loading="lazy"></div>
+    <div class="ss-why-img reveal"><img src="img-finca-moon.jpg" alt="Full moon over the lake at Finca El P&eacute;ndulo" loading="lazy"></div>
   </div>
 </section>
 
@@ -294,7 +302,7 @@ h2.sec em{font-style:italic}
       <div class="ss-day opt"><div class="ss-day-when"><b>Tue 23</b><span>Optional</span></div><div class="ss-day-what"><h3>Arrive early <span class="ss-tag">Add-on</span></h3><p>Come a night before to land, rest and settle into the land before ceremony.</p></div></div>
       <div class="ss-day"><div class="ss-day-when"><b>Wed 24</b><span>Arrival</span></div><div class="ss-day-what"><h3>First ceremony</h3><p>Arrive at the Finca and share lunch. At night, the first of two big open ceremonies held by Humberto. Our group sits together.</p></div></div>
       <div class="ss-day"><div class="ss-day-when"><b>Thu 25</b><span>Ceremony</span></div><div class="ss-day-what"><h3>Second ceremony</h3><p>A slow morning and a day to rest, then the second open ceremony with Humberto.</p></div></div>
-      <div class="ss-day"><div class="ss-day-when"><b>Fri 26</b><span>Good Friday</span></div><div class="ss-day-what"><h3>A quiet day</h3><p>Rest, meals together and time to let the ceremonies land before the festival opens.</p></div></div>
+      <div class="ss-day"><div class="ss-day-when"><b>Fri 26</b><span>Good Friday &middot; Open day</span></div><div class="ss-day-what"><h3>An open day to rest and integrate</h3><p>A free day to rejuvenate mind, body and soul. We lead integration circles and somatic practice for anyone who wants them, and the rest of the day is yours.</p></div></div>
       <div class="ss-day"><div class="ss-day-when"><b>Sat 27</b><span>Festival</span></div><div class="ss-day-what"><h3>Familia Sagrada, day one</h3><p>Medicine music, ceremony and workshops from sunrise to the fire.</p></div></div>
       <div class="ss-day"><div class="ss-day-when"><b>Sun 28</b><span>Easter Sunday</span></div><div class="ss-day-what"><h3>Familia Sagrada, day two</h3><p>The festival continues through Easter Sunday. We stay the night instead of rushing out.</p></div></div>
       <div class="ss-day"><div class="ss-day-when"><b>Mon 29</b><span>Departure</span></div><div class="ss-day-what"><h3>Breakfast and goodbyes</h3><p>One last breakfast together, then home.</p></div></div>
@@ -306,15 +314,31 @@ h2.sec em{font-style:italic}
   </div>
 </section>
 
+<!-- GALLERY -->
+<section class="ss-gallery">
+  <div class="wrap">
+    <span class="s-label reveal">The last two years</span>
+    <div class="ss-gal reveal">
+      <img src="img-finca-window.jpg" alt="Stained glass window at sunset" loading="lazy">
+      <img src="img-finca-ceremony-space.jpg" alt="The ceremony space set up for the night" loading="lazy">
+      <img src="img-finca-house.jpg" alt="The orange house with its cactus fence" loading="lazy">
+      <img src="img-finca-palapa-crowd.jpg" alt="The family gathered under the palapa" loading="lazy">
+      <img src="img-finca-statue.jpg" alt="A statue among bougainvillea" loading="lazy">
+      <img src="img-finca-palapa.jpg" alt="A palapa in the fields" loading="lazy">
+      <img src="img-finca-trevor-horse.jpg" alt="Trevor with the horses at the Finca" loading="lazy">
+    </div>
+  </div>
+</section>
+
 <!-- PLACE -->
 <section class="ss-place" id="place">
-  <div class="ss-place-img reveal"><img src="img-hero-ceremony.jpg" alt="Ceremony space" loading="lazy"></div>
+  <div class="ss-place-img reveal"><img src="img-finca-agave.jpg" alt="Agave fields and a palapa at Finca El P&eacute;ndulo" loading="lazy"></div>
   <div class="ss-place-text reveal">
     <span class="s-label">The place</span>
     <h2 class="sec">Finca El P&eacute;ndulo.</h2>
     <p>A ranch in the Altos de Jalisco among the agave fields, with a stone ceremony hall, a palapa, a temazcal and room for a whole family to gather around the fire.</p>
     <p>It sits a little over an hour from Guadalajara, which makes it easy to reach from almost anywhere.</p>
-    <p class="ss-place-meta">Tepatitl&aacute;n de Morelos, Jalisco &middot; Fly into Guadalajara (GDL)<br><a href="https://www.instagram.com/fincaelpendulooficial/" target="_blank" rel="noopener">Finca El P&eacute;ndulo on Instagram</a> &middot; <a href="https://www.instagram.com/la.familiasagrada/" target="_blank" rel="noopener">Familia Sagrada on Instagram</a></p>
+    <p class="ss-place-meta">Tepatitl&aacute;n de Morelos, Jalisco &middot; Fly into Guadalajara (GDL), about an hour away. Transport is not included, and we can help you organize it.<br><a href="https://www.instagram.com/fincaelpendulooficial/" target="_blank" rel="noopener">Finca El P&eacute;ndulo on Instagram</a> &middot; <a href="https://www.instagram.com/la.familiasagrada/" target="_blank" rel="noopener">Familia Sagrada on Instagram</a></p>
   </div>
 </section>
 
@@ -374,7 +398,7 @@ h2.sec em{font-style:italic}
         <h3>Not included</h3>
         <ul>
           <li>Flights to Guadalajara</li>
-          <li>Transport from Guadalajara to the Finca</li>
+          <li>Transport from Guadalajara airport to the Finca, about an hour. We can help you organize it.</li>
           <li>The optional Tuesday night, unless you add it</li>
           <li>Anything personal you buy at the festival</li>
         </ul>
@@ -419,7 +443,7 @@ h2.sec em{font-style:italic}
 
 <!-- CLOSE -->
 <section class="ss-cta">
-  <div class="ss-cta-bg"><img src="img-humberto-fire.jpg" alt="Humberto in ceremony" loading="lazy"></div>
+  <div class="ss-cta-bg"><img src="img-finca-fire.jpg" alt="The fire at night at Finca El P&eacute;ndulo" loading="lazy"></div>
   <div class="ss-cta-overlay"></div>
   <div class="ss-cta-in reveal">
     <h2>Come home to the family.</h2>
@@ -446,8 +470,8 @@ document.querySelectorAll('.ss-hero .reveal').forEach(function(el){var d=parseIn
 /* ── PRICING (USD, per person, Wednesday to Monday, all inclusive) ──
    Edit these numbers to change every price on the page. */
 var ROOMS={
-  acampar:{name:'Camping',desc:'Bring your own tent and sleep under the stars.',shared:900,alone:null,min:1,max:4,tueShared:60,tueAlone:null,group:false},
-  hostal:{name:'Hostal',desc:'Shared dorm, El Hormiguero. Up to 15 people.',shared:1000,alone:null,min:1,max:4,tueShared:75,tueAlone:null,group:false},
+  acampar:{name:'Camping',desc:'A comfortable tent, set up and ready for you, with batteries provided. Sleep under the stars.',shared:900,alone:null,min:1,max:4,tueShared:60,tueAlone:null,group:false},
+  hostal:{name:'Hostal',desc:'Two shared dorms: six beds for women, seven beds for men.',shared:1000,alone:null,min:1,max:4,tueShared:75,tueAlone:null,group:false},
   privada:{name:'Privada',desc:'Private room for 1 to 3 people.',shared:1250,alone:1450,min:1,max:3,tueShared:110,tueAlone:170,group:true},
   deluxe:{name:'Deluxe',desc:'Upgraded private room for 1 to 3 people.',shared:1400,alone:1600,min:1,max:3,tueShared:130,tueAlone:200,group:true},
   aldea:{name:'Aldea',desc:'A private space for your group of 2 to 4.',shared:1450,alone:null,min:2,max:4,tueShared:140,tueAlone:null,group:true}
