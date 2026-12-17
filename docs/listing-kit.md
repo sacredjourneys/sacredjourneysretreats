@@ -11,7 +11,7 @@ Rules: no dashes, plain words, only true claims. Keep facts in sync with llms.tx
 - Community page: https://www.sacredjourneysretreats.com/puerto-escondido
 - Instagram: @sacredjourneys.co  YouTube: @SacredJourneysOfficial
 - Where: Puerto Escondido, Oaxaca, Mexico (service area, no public street address)
-- Season: November to April, weekly gatherings at Casa Las Nubes
+- Season: November to April, weekly gatherings (house name stays off social posts and Google)
 - Retreats: yearly seven day retreat in Puerto Escondido, next October 2027, ten to fifteen people. Ceremonies held by Humberto Alcalá and his team. Every booking starts with a conversation with the team and a medical screening.
 - Semana Santa 2027: March 24 to 29, Finca El Péndulo, Tepatitlán de Morelos, Jalisco. From $900 USD all inclusive.
 - Proof points: October 2025, eight people, all first timers. November 2026, twelve people: four returning, six referred by the first group, two from the network. WhatsApp community of over 200.
@@ -32,8 +32,11 @@ New in town, or curious? Message Trevor on WhatsApp. He loves these conversation
 ## YouTube channel description
 Sacred Journeys is a conscious community in Puerto Escondido, Mexico. Weekly gatherings at Casa Las Nubes, small plant medicine retreats held by Humberto Alcalá and his team, and stories from the people who came. New in town or curious? Message Trevor on WhatsApp: +52 954 206 1152. https://www.sacredjourneysretreats.com/puerto-escondido
 
+## Privacy rule (Trevor, Dec 16 2026)
+Don't name the house (Casa Las Nubes) or list the weekly schedule on Facebook or other social posts. No promotional posts in Facebook groups. Answer questions only, keep it light, point to WhatsApp and the website.
+
 ## Reply template (Reddit, Facebook, WhatsApp groups). Adjust to the actual question.
-Hey, I run Sacred Journeys here in Puerto Escondido. In season we have something on every week at Casa Las Nubes: sunset Music and Mantras, Wellness Saturdays with breathwork, cold plunge and sound healing, and community dinners. Anyone is welcome. If you want to know what's on this week, message me on WhatsApp (+52 954 206 1152). Happy to chat, no pitch. More here: sacredjourneysretreats.com/puerto-escondido
+Hey, I run Sacred Journeys here in Puerto Escondido. In season we have something on most weeks: sunset Music and Mantras, Wellness Saturdays with breathwork, cold plunge and sound healing, and community dinners. Anyone is welcome. If you want to know what's on this week, message me on WhatsApp (+52 954 206 1152). Happy to chat, no pitch. More here: sacredjourneysretreats.com/puerto-escondido
 
 ## Reply template for ayahuasca questions
 We hold one small retreat a year in Puerto Escondido (next one October 2027), with ceremonies held by Humberto Alcalá and his team. It's built for first timers: our October 2025 group were all new to it. Everything starts with a conversation with the team and a medical screening, so you can ask anything first. WhatsApp me if you're curious: +52 954 206 1152.
