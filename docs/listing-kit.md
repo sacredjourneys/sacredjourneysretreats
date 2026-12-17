@@ -12,7 +12,7 @@ Rules: no dashes, plain words, only true claims. Keep facts in sync with llms.tx
 - Instagram: @sacredjourneys.co  YouTube: @SacredJourneysOfficial
 - Where: Puerto Escondido, Oaxaca, Mexico (service area, no public street address)
 - Season: November to April, weekly gatherings (house name stays off social posts and Google)
-- Retreats: yearly seven day retreat in Puerto Escondido, next October 2027, ten to fifteen people. Ceremonies held by Humberto Alcalá and his team. Every booking starts with a conversation with the team and a medical screening.
+- Retreats: yearly seven day retreat in Puerto Escondido, planned for October or November 2027, ten to fifteen people. Ceremonies held by Humberto Alcalá and his team. Every booking starts with a conversation with the team and a medical screening.
 - Semana Santa 2027: March 24 to 29, Finca El Péndulo, Tepatitlán de Morelos, Jalisco. From $900 USD all inclusive.
 - Proof points: October 2025, eight people, all first timers. November 2026, twelve people: four returning, six referred by the first group, two from the network. WhatsApp community of over 200.
 
@@ -39,4 +39,4 @@ Don't name the house (Casa Las Nubes) or list the weekly schedule on Facebook or
 Hey, I run Sacred Journeys here in Puerto Escondido. In season we have something on most weeks: sunset Music and Mantras, Wellness Saturdays with breathwork, cold plunge and sound healing, and community dinners. Anyone is welcome. If you want to know what's on this week, message me on WhatsApp (+52 954 206 1152). Happy to chat, no pitch. More here: sacredjourneysretreats.com/puerto-escondido
 
 ## Reply template for ayahuasca questions
-We hold one small retreat a year in Puerto Escondido (next one October 2027), with ceremonies held by Humberto Alcalá and his team. It's built for first timers: our October 2025 group were all new to it. Everything starts with a conversation with the team and a medical screening, so you can ask anything first. WhatsApp me if you're curious: +52 954 206 1152.
+We hold one small retreat a year in Puerto Escondido (next one planned for October or November 2027), with ceremonies held by Humberto Alcalá and his team. It's built for first timers: our October 2025 group were all new to it. Everything starts with a conversation with the team and a medical screening, so you can ask anything first. WhatsApp me if you're curious: +52 954 206 1152.
